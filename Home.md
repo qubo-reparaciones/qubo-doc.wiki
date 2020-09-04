@@ -1,6 +1,6 @@
 # Propósito
 
-**Qubo reparaciones** es una plataforma web, diseñada para que como administrador puedas crear y gestionar los pedidos de reparación de aparatos electrónicos. Esto incluye hacer el seguimiento en la cadena de reparadores y el manejo de presupuesto mediante mail con el cliente. Funcionalidades extra como manejo de stock, stock mínimo, inventario, ventas, reportes, enviar boleto a la AFIP están pensadas en una segunda iteración.
+**Qubo reparaciones** es una plataforma web, diseñada para que como administrador puedas crear y gestionar los pedidos de reparación de aparatos electrónicos. Esto incluye hacer el seguimiento en la cadena de reparadores y el manejo de presupuesto mediante mail con el cliente.
 
 Esta aplicación está pensada para cualquier pequeña y mediana cadena de venta y reparaciones de aparatos electrónicos que busque mayor organización en sus reparaciones, trackeo de las tareas, y manejar más cuestiones propias en la gestión de un comercio que vende y repara productos electrónicos.
 
@@ -38,3 +38,12 @@ Esta aplicación está pensada para cualquier pequeña y mediana cadena de venta
 * Borrar o modificar los presupuestos.
 * Listar todos los pedidos, filtrarlos y ordenarlos por fecha, cliente, producto, y estado.
 * Fragmentar el costo entre lo que va al técnico y queda en la sucursal
+
+# Funcionalidades futuras
+* Control de stock
+* Setear stock mínimo
+* Inventario
+* Ventas
+* Reportes de ventas
+* Reportes por productos
+* Enviar boleto a la AFIP

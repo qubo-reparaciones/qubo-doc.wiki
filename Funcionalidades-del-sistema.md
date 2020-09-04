@@ -4,6 +4,7 @@
 * Crear cuentas para técnicos
 * Crear sucursales(?)
 * Asignar técnicos a sucursales(?)
+* El sistema debe avisar al administrador de los cambios de estado seleccionados para las ordenes elegidas.
 
 ### Como Técnico 
 * Cargar los datos de un cliente nuevo. 
@@ -26,7 +27,6 @@
 * `REPARADO` (Listo par entregar)
 * `ENTREGADO` (Cuando es entregado al cliente)
 * Borrar o modificar los pedidos.
+* Borrar o modificar los presupuestos.
 * Listar todos los pedidos, filtrarlos y ordenarlos por fecha, cliente, producto, y estado.
-
-* El sistema debe avisar al administrador de los cambios de estado seleccionados para las ordenes elegidas.
 * Fragmentar el costo entre lo que va al técnico y queda en la sucursal
